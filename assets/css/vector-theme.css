@@ -1,0 +1,53 @@
+﻿/* Vector theme — vaporwave star palette */
+:root, [data-theme="dark"] {
+  --canvas: #0a0614;
+  --background: 270 45% 6%;
+  --foreground: 300 40% 96%;
+  --card: 280 35% 10%;
+  --card-foreground: 300 40% 96%;
+  --primary: 310 90% 62%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 270 30% 16%;
+  --secondary-foreground: 300 20% 88%;
+  --muted: 270 25% 14%;
+  --muted-foreground: 280 15% 65%;
+  --accent: 280 40% 18%;
+  --accent-foreground: 300 40% 96%;
+  --border: 280 25% 22%;
+  --input: 280 25% 24%;
+  --ring: 310 90% 62%;
+  --glow: 310 90% 55%;
+  --wash: 255 240 255;
+  --orb-a: #c026ff66;
+  --orb-b: #7c3aed55;
+  --orb-c: #ff2d9555;
+  --glass-top: #ffffff14;
+  --glass-bottom: #3b07642b;
+  --glass-rim: #f5d0fe29;
+  --glass-card: #2e106533;
+  --glass-thick: #1a0b2edd;
+}
+html:not([data-palette="classic"]) {
+  background:
+    radial-gradient(60% 60% at 12% 20%, #7c3aed44 0%, transparent 70%),
+    radial-gradient(50% 55% at 90% 80%, #ff2d9538 0%, transparent 65%),
+    radial-gradient(55% 50% at 70% 10%, #c026ff33 0%, transparent 70%),
+    var(--canvas) !important;
+  background-attachment: fixed !important;
+}
+.glass-tint {
+  color: #fff !important;
+  background: linear-gradient(135deg, #ff2d95 0%, #c026ff 50%, #7c3aed 100%) !important;
+  box-shadow: inset 0 1px #ffffff66, 0 10px 28px -8px #c026ffa6 !important;
+}
+html:not([data-palette="classic"]) .btn-liquid:hover {
+  color: #fff !important;
+  background-image: linear-gradient(135deg, #ff4da6 0%, #a855f7 100%) !important;
+}
+/* brand wordmark color */
+[data-brand-logo] span, a[data-brand-logo] span {
+  color: #f8f0ff !important;
+}
+[data-brand-logo] .text-primary, a[data-brand-logo] span.text-primary {
+  color: #ff6bcb !important;
+}
