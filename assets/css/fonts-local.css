@@ -1,0 +1,59 @@
+/* Local @font-face declarations extracted from paste-co.de (3m3nuyxgsa_cf.css) */
+@font-face {
+  font-family: "Onest";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/8800dfc60902df36-s.p.2sla2yow9-9p_.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Onest Fallback";
+  src: local("Arial");
+  ascent-override: 93.75%;
+  descent-override: 28.43%;
+  line-gap-override: 0%;
+  size-adjust: 104.53%;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/99e609270109b47d-s.p.30xqm3yldpj47.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/effe91970fc4db64-s.p.27korwsf9c79u.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Unbounded";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("../fonts/b59689b1142d37ce-s.p.1bk8_xp319hr4.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Unbounded Fallback";
+  src: local("Arial");
+  ascent-override: 73.93%;
+  descent-override: 18.2%;
+  line-gap-override: 0%;
+  size-adjust: 134.59%;
+}
+
+/* Next.js font module variable classes + root defaults */
+:root,
+.onest_aeea6b80-module__kB6jJG__variable {
+  --font-sans: "Onest", "Onest Fallback", system-ui, -apple-system, sans-serif;
+}
+:root,
+.ibm_plex_mono_a3db29c4-module__vG59MW__variable {
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+:root,
+.unbounded_6ba978ee-module__bIyXFq__variable {
+  --font-display: "Unbounded", "Unbounded Fallback", sans-serif;
+}

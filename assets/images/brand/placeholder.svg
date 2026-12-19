@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <title>No preview</title>
+  <defs>
+    <linearGradient id="sr-base" x1="0" y1="720" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#59343d"/>
+      <stop offset="0.52" stop-color="#4f343a"/>
+      <stop offset="1" stop-color="#3d282e"/>
+    </linearGradient>
+    <radialGradient id="sr-left" cx="120" cy="340" r="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#89454d" stop-opacity="0.88"/>
+      <stop offset="0.55" stop-color="#753d46" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#753d46" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sr-br" cx="1160" cy="670" r="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#de8a7a" stop-opacity="0.96"/>
+      <stop offset="0.38" stop-color="#c06f6a" stop-opacity="0.52"/>
+      <stop offset="0.72" stop-color="#954d54" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#954d54" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sr-sheen" x1="0" y1="0" x2="0" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbf8f1" stop-opacity="0.09"/>
+      <stop offset="0.4" stop-color="#fbf8f1" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sr-star" cx="0.38" cy="0.32" r="0.72">
+      <stop offset="0" stop-color="#fbf8f1"/>
+      <stop offset="0.62" stop-color="#f2ebe4"/>
+      <stop offset="1" stop-color="#d8cac4"/>
+    </radialGradient>
+    <filter id="sr-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#221318" flood-opacity="0.58"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sr-base)"/>
+  <rect width="1280" height="720" fill="url(#sr-left)"/>
+  <rect width="1280" height="720" fill="url(#sr-br)"/>
+  <rect width="1280" height="720" fill="url(#sr-sheen)"/>
+  <g transform="translate(640 365) scale(1.18)" filter="url(#sr-shadow)">
+    <path d="M 0,-138
+             C 18,-138 30,-78 46,-65
+             C 62,-52 126,-62 132,-44
+             C 138,-26 84,8 78,28
+             C 72,48 102,106 86,118
+             C 70,130 20,88 0,88
+             C -20,88 -70,130 -86,118
+             C -102,106 -72,48 -78,28
+             C -84,8 -138,-26 -132,-44
+             C -126,-62 -62,-52 -46,-65
+             C -30,-78 -18,-138 0,-138 Z"
+          fill="url(#sr-star)"
+          stroke="#fbf8f1"
+          stroke-width="2"
+          stroke-opacity="0.45"
+          stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,263 @@
+/* ==========================================================================
+   Smoked Rosewood & Terracotta Theme (matched to uploaded reference image-2)
+   Sampled anchors:
+     - Smoked Plum:       #3d282e  (top-right shadow)
+     - Muted Mauve:       #59353d  (top-left & bottom-left)
+     - Dusty Rosewood:    #89454d  (left-mid & bottom-mid; #753d46, #954d54)
+     - Terracotta Clay:   #d58175  (bottom-right warm glow; #de8a7a, #c06f6a)
+     - Ash Taupe:         #99807c  (muted neutral)
+     - Warm Parchment:    #fbf8f1  (highlight text & star)
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  --canvas: #140d0f;
+  --background: 343 21% 6%;
+  --foreground: 42 52% 96%;
+  --card: 344 19% 11%;
+  --card-foreground: 42 52% 96%;
+  --popover: 344 20% 12%;
+  --popover-foreground: 42 52% 96%;
+  --primary: 8 52% 65%;
+  --primary-foreground: 42 56% 97%;
+  --secondary: 346 15% 17%;
+  --secondary-foreground: 18 18% 84%;
+  --muted: 346 14% 15%;
+  --muted-foreground: 10 13% 63%;
+  --accent: 346 16% 21%;
+  --accent-foreground: 42 52% 96%;
+  --destructive: 2 56% 52%;
+  --destructive-foreground: 42 56% 97%;
+  --border: 346 14% 23%;
+  --input: 346 14% 26%;
+  --ring: 8 52% 65%;
+  --chart-1: 8 52% 65%;
+  --chart-2: 353 33% 52%;
+  --chart-3: 347 25% 40%;
+  --chart-4: 24 44% 62%;
+  --chart-5: 10 13% 58%;
+  --sidebar-background: 343 21% 6%;
+  --sidebar-foreground: 32 30% 92%;
+  --sidebar-primary: 8 52% 65%;
+  --sidebar-primary-foreground: 42 56% 97%;
+  --sidebar-accent: 346 15% 17%;
+  --sidebar-accent-foreground: 42 52% 96%;
+  --sidebar-border: 346 14% 23%;
+  --sidebar-ring: 8 52% 65%;
+  --glow: 8 48% 60%;
+  --wash: 251 240 232;
+
+  /* Soft, muted smoked-mauve liquid glass surfaces */
+  --glass-top: #f5e6de14;
+  --glass-bottom: #3d282e2b;
+  --glass-rim: #f7e8df29;
+  --glass-hairline: #e8d2c818;
+  --glass-caustic: #d581751f;
+  --glass-drop: #090506db;
+  --glass-card: #3d282e33;
+  --glass-thick: #26181cdd;
+  --glass-thick-rim: #f7e8df28;
+  --glass-thick-drop: #070405eb;
+  --well: #0f090b7d;
+  --well-shade: #0000009e;
+  --pill-top: #f5e6de24;
+  --pill-bottom: #89454d24;
+  --pill-rim: #f5e4db3b;
+  --pill-drop: #0000008c;
+
+  /* Ambient orbs matching image-2's dusty rosewood & terracotta glow */
+  --orb-a: #89454d66;
+  --orb-b: #4f343a5e;
+  --orb-c: #de8a7a52;
+}
+
+/* Soft painterly backdrop directly echoing image-2's gradient across the viewport */
+html:not([data-palette="classic"]) {
+  background:
+    radial-gradient(62% 62% at 10% 42%, #753d463d 0%, transparent 70%),
+    radial-gradient(54% 58% at 92% 90%, #d5817538 0%, transparent 64%),
+    radial-gradient(60% 60% at 84% 10%, #3d282e5c 0%, transparent 70%),
+    var(--canvas);
+  background-attachment: fixed;
+}
+
+[data-theme="light"] {
+  --canvas: #f4eee9;
+  --background: 28 32% 94%;
+  --foreground: 344 26% 16%;
+  --card: 36 45% 98%;
+  --card-foreground: 344 26% 16%;
+  --popover: 36 45% 98%;
+  --popover-foreground: 344 26% 16%;
+  --primary: 353 38% 39%;
+  --primary-foreground: 42 56% 97%;
+  --secondary: 20 18% 89%;
+  --secondary-foreground: 346 20% 26%;
+  --muted: 20 16% 90%;
+  --muted-foreground: 350 12% 40%;
+  --accent: 20 18% 87%;
+  --accent-foreground: 344 26% 16%;
+  --destructive: 2 52% 44%;
+  --destructive-foreground: 42 56% 97%;
+  --border: 18 14% 83%;
+  --input: 18 14% 80%;
+  --ring: 353 38% 39%;
+  --chart-1: 353 38% 39%;
+  --chart-2: 8 46% 52%;
+  --chart-3: 347 24% 34%;
+  --chart-4: 24 38% 48%;
+  --chart-5: 10 12% 44%;
+  --sidebar-background: 28 32% 94%;
+  --sidebar-foreground: 344 26% 16%;
+  --sidebar-primary: 353 38% 39%;
+  --sidebar-primary-foreground: 42 56% 97%;
+  --sidebar-accent: 20 18% 89%;
+  --sidebar-accent-foreground: 344 26% 16%;
+  --sidebar-border: 18 14% 83%;
+  --sidebar-ring: 353 38% 39%;
+  --glow: 353 38% 39%;
+  --wash: 61 40 46;
+
+  --glass-top: #fdfaf7d4;
+  --glass-bottom: #f7efeaa6;
+  --glass-rim: #fffffff5;
+  --glass-hairline: #3d282e1c;
+  --glass-caustic: #ffffffbf;
+  --glass-drop: #3d282e24;
+  --glass-card: #fcf8f4b3;
+  --glass-thick: #fcf8f5e3;
+  --glass-thick-rim: #ffffff;
+  --glass-thick-drop: #3d282e33;
+  --well: #3d282e0e;
+  --well-shade: #3d282e1a;
+  --pill-top: #fffdf9;
+  --pill-bottom: #f8f1ece6;
+  --pill-rim: #3d282e1c;
+  --pill-drop: #3d282e26;
+
+  --orb-a: #89454d38;
+  --orb-b: #59353d29;
+  --orb-c: #d581754f;
+}
+
+html[data-theme="light"]:not([data-palette="classic"]) {
+  background:
+    radial-gradient(62% 62% at 10% 42%, #89454d1c 0%, transparent 70%),
+    radial-gradient(54% 58% at 92% 90%, #d581752e 0%, transparent 64%),
+    radial-gradient(60% 60% at 84% 10%, #59353d18 0%, transparent 70%),
+    var(--canvas);
+  background-attachment: fixed;
+}
+
+/* Muted terracotta -> dusty rosewood -> smoked plum CTA pill */
+.glass-tint {
+  color: #fbf8f1;
+  background: linear-gradient(135deg, #c47469 0%, #89454d 54%, #523038 100%);
+  box-shadow:
+    inset 0 1px #fbf2ec66,
+    inset 0 -2px 6px #26141952,
+    0 10px 28px -8px #89454da6;
+}
+
+/* Keep liquid-button hover crisp, warm, and high-contrast */
+html:not([data-palette="classic"]) .btn-liquid:hover {
+  color: #fbf8f1;
+  background-color: #89454d;
+  background-image: linear-gradient(135deg, #b86a60 0%, #7d3e46 100%);
+  box-shadow:
+    inset 0 1px 0 0 #fbf2ec4d,
+    0 10px 26px -8px #89454d99;
+}
+
+/* Position orbs to mirror image-2 (rosewood left-mid, smoked plum top-right, terracotta bottom-right) */
+.ambient-orb--a {
+  top: 5vmax;
+  left: -20vmax;
+}
+.ambient-orb--c {
+  left: auto;
+  right: -12vmax;
+  bottom: -24vmax;
+}
+
+/* Lite perf solid fallback tints */
+html[data-perf="lite"] {
+  --glass-thick: #22161af7;
+}
+html[data-perf="lite"][data-theme="light"] {
+  --glass-thick: #fcf8f5fa;
+}
+
+/* Role name accents harmonized with muted terracotta & parchment */
+.name-booster {
+  color: #de8a7a;
+  filter: drop-shadow(0 0 6px #c06f6a59);
+  background-image: linear-gradient(90deg, #de8a7a, #e8c7be, #fbf8f1, #c06f6a, #9e5f64, #de8a7a);
+}
+[data-theme="light"] .name-booster {
+  filter: none;
+  background-image: linear-gradient(90deg, #59353d, #89454d, #c06f6a, #753d46, #a86460, #59353d);
+}
+.name-donator {
+  -webkit-text-fill-color: #e4a598;
+  color: #e4a598 !important;
+  text-shadow: 0 0 4px #d5817580, 0 0 12px #89454d66;
+}
+[data-theme="light"] .name-donator {
+  -webkit-text-fill-color: #7d3b43;
+  color: #7d3b43 !important;
+  text-shadow: 0 0 6px #c06f6a38;
+}
+
+/* Softly desaturate the sponsor banner into warm matte plum-taupe */
+html:not([data-palette="classic"]) .pc-sponsor-img {
+  filter: grayscale(1) sepia(0.34) hue-rotate(314deg) saturate(1.12) brightness(0.95) contrast(1.03);
+}
+
+/* Keep Halloween accent intact if toggled */
+html[data-holiday="halloween"] .glass-tint {
+  background: linear-gradient(#ff9924, #eb4600);
+  box-shadow: inset 0 1px #fff6, inset 0 -2px 6px #0000002e, 0 10px 28px -8px #ff6600b3;
+}
+
+/* Optional override to revert back to the original scraped cobalt blue theme */
+html[data-palette="classic"] {
+  --canvas: #000;
+  --background: 0 0% 0%;
+  --foreground: 240 10% 96%;
+  --muted-foreground: 240 5% 62%;
+  --primary: 210 100% 55%;
+  --ring: 210 100% 62%;
+  --glow: 210 100% 55%;
+  --wash: 255 255 255;
+  --glass-top: #ffffff16;
+  --glass-bottom: #ffffff08;
+  --glass-rim: #ffffff2e;
+  --glass-hairline: #ffffff0f;
+  --glass-caustic: #ffffff1f;
+  --glass-drop: #000c;
+  --glass-card: #ffffff0d;
+  --glass-thick: #121216b8;
+  --orb-a: #0080ff57;
+  --orb-b: #0a4bff3d;
+  --orb-c: #005eeb33;
+}
+html[data-palette="classic"][data-theme="light"] {
+  --canvas: #eef0f5;
+  --background: 228 20% 95%;
+  --foreground: 240 10% 8%;
+  --muted-foreground: 240 4% 40%;
+  --primary: 211 100% 45%;
+  --ring: 211 100% 45%;
+  --wash: 0 0 0;
+  --glass-top: #ffffffc7;
+  --glass-bottom: #ffffff80;
+  --glass-thick: #ffffffd1;
+  --orb-a: #3d9eff4d;
+  --orb-b: #5280ff38;
+  --orb-c: #4791ff38;
+}
+html[data-palette="classic"] .glass-tint {
+  background: linear-gradient(#39f, #006af5);
+  box-shadow: inset 0 1px #fff6, inset 0 -2px 6px #0000002e, 0 10px 28px -8px #1a8cffb3;
+}
